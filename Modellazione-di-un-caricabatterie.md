@@ -55,4 +55,4 @@ In questo modo si viene a creare un segmento che divide in due parti il parallel
 
 ![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/10_872514.JPG)
 
-Con quest'ultimo passaggio la realizzazione del caricabatterie su 3DS max è terminata
+Con quest'ultimo passaggio la realizzazione del caricabatterie su 3DS max è terminata.
