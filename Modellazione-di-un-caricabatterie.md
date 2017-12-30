@@ -51,4 +51,4 @@
 
 ### Creare nuovi loop più o meno distanti a seconda delle rotondità che vogliamo ottenere con il comando TurboSmooth (Iteration 3).
 ![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/13.JPG)
-Con quest'ultimo passaggio la realizzazione del caricabatterie su 3DS max è terminata.
+### Con quest'ultimo passaggio la realizzazione del caricabatterie su 3DS max è terminata.
