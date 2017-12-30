@@ -29,9 +29,9 @@
 ### Selezionare gli edges ai lati del box superiore e spostarli in modo da creare la forma esagonale della parte superiore del carica batterie
 ![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/6.JPG)
 
-### Per creare la porta usb nella faccia inferiore del box, inserire dei loop nella faccia interessata per delimitare le facce della porta usb che saranno poi estruse (con altezze differenti) verso il basso
+### Per creare la porta usb nella faccia inferiore del box, inserire dei loop nella faccia interessata per delimitare le facce della porta usb e con il comando Inset creare la faccia per il componente metallico della porta usb
 
-### Estrudere verso il basso i "polygon" dell'incavo della porta usb.
+### Estrudere verso il basso i "polygon" dell'incavo della porta usb lasciando più alta quella del componente metallico.
 ![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/7.JPG)
 
 ### Per realizzare i due spinotti del caricabatterie, ho innanzitutto creato un cilindro di raggio e altezza proporzionati a quelli del caricabatterie.
