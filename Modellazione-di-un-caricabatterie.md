@@ -4,11 +4,8 @@
 
 # INSERIMENTO IMMAGINI DI RIFERIMENTO
 ### Per inserire le due foto bisogna creare due piani che abbiano la stessa dimensioni in pixel della foto.
-### Dal menù "Create"--> Standard Primitivies --> Object Type --> Plane. Successivamente bisogna cambiare i valori dei parametri in larghezza e altezza a seconda dei pixel dell'immagini che abbiamo.
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/1_872514.JPG)
+### Dal menù "Create"--> Standard Primitivies --> Object Type --> Plane. Successivamente bisogna cambiare i valori dei parametri in larghezza e altezza a seconda dei pixel dell'immagini che abbiamo e inserire le foto con l'assegnazione dei materiali.
 
-### Dopo di che, per inserire le immagini nei piani, bisogna assegnare il materiale con il comando "Material Editor" e inserire le immagini nei rispettivi piani verticale e orizzontale.
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/2_872514.JPG)
 
 # REALIZZAZIONE CARICABATTERIE 
 ## I primi solidi
@@ -16,43 +13,42 @@
 ### - Il parallelepipedo di base rettangolare
 ### - Il parallelepipedo sovrastante con base esagonale
 ### - I due cilindri per l'attacco alla corrente
-### Per realizzarli quindi bisogna creare 2 box (cercando di rispettare le dimensioni delle foto di riferimento) e due cilindri. 
+### Creare quindi un box che rispetti le dimensioni della parte più grande (quella inferiore) del caricabatterie facendo riferimento alle immagini.
+### Selezionare uno degli edge più corti della faccia superiore e utilizzare comando "Alt+R" di Taglio. Dopo con l'opzione Connect Setting creare due segmenti che saranno 2 dei 4 lati per la base del 2 solido. 
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/1.JPG)
 
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/3_872514.JPG)
+### Ripetere la stessa cosa partendo questa volta dal bordo più lungo, creando così altri due nuovi tagli e distanziarli.
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/2.JPG)
 
-In un secondo momento si andrà, invece, a perfezionare i solidi con le loro forme, curve, ecc.
+### Selezionare la faccia interna e estruderla 
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/3.JPG) ![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/4.JPG)
 
-## Sovrapposizione dei solidi
-### Per fare in modo che i solidi si sovrappongono in modo preciso e si uniscano creando un unico solido bisogna attivare gli snap "Perpendicular, face, center face, edge/segment, midpoint" e posizionare il box più piccolo al di sopra di quello più grande. Per accertarsi che siano centrati è bene allineare i due solidi con il comando "Allign" con le seguenti opzioni attive: 
+### Sempre con lo stesso procedimento usato precedentemente, creare un taglio al centro del box
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/5.JPG)
 
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/4_872514.JPG)
+### Selezionare gli edges ai lati del box superiore e spostarli in modo da creare la forma esagonale della parte superiore del carica batterie
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/6.JPG)
 
-### Stessa cosa ripeterla anche con i cilindri e con le sfere realizzate successivamente e sovrapposte sui cilindri per creare le rotondità degli attacchi.
-### Dopo di che si selezionano tutti i solidi e per fare in modo che siano tutti posizionati in modo simmetrico tra loro, scegliere dal menù Modifiers->Mesh Editing->Symmetry e applicarla sia sull'asse x e y
+### Per creare la porta usb nella faccia inferiore del box, inserire dei loop nella faccia interessata per delimitare le facce della porta usb che saranno poi estruse (con altezze differenti) verso il basso
 
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/5_872514.JPG)
+### Estrudere verso il basso i "polygon" dell'incavo della porta usb.
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/7.JPG)
 
-## Parallelepipedo a base esagonale
-### Il parallelepipedo a base esagonale si realizza modificando i segmenti all'interno del box. In questo caso bisogna portare a 2 il valore "Height Segs" nel menù dei parametri.
-In questo modo si viene a creare un segmento che divide in due parti il parallelepipedo. Per andare a formare la forma di esagono, con lo Snap attivo su Vertex, selezionare il segmento al lato del parallelepipedo e spostarlo in corrispondenza della metà del parallelepipedo inferiore (Saranno visibili le linee di simmetria attivate precedentemente)
+### Per realizzare i due spinotti del caricabatterie, ho innanzitutto creato un cilindro di raggio e altezza proporzionati a quelli del caricabatterie.
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/8.JPG)
 
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/6_872514.JPG)
+### Dopo di che, ho inserito diversi swift loop sulla "testa" del cilindro, in modo da averne di più vicino al perimentro e man man più distanti mentre ci avviciniamo verso il centro
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/9.JPG)
 
-## Arrotondamento angoli e creazione curve
-### Per smussare gli angoli è necessario inserire più swift loop e posizionarli in base a quanto sia accentuate o meno le rotondità dell'oggetto. Negli angoli più tondi saranno di meno, mentre negli angoli più spigolosi e con curve a minor raggio gli swift loops saranno di numero maggiore e posizionati più vicini tra loro.
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/7_872514.JPG)
+### In questo modo, andando a spostare i loop concentrici sull'asse y si verrà a formare la parte finale tonda della spina
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/10.JPG)
 
-### Dopo aver posizionato gli sfiwt loop, selezionare il comando turbo smooth che arrotonderà i lati dei solidi.
-### Per creare invece la rientranza del caricabatteria sulla faccia laterale bisogna creare una capsula tramite il comando "Create" -->Extended Primitives--> Capsule. Successivamente impostare il raggio e la lunghezza desiderata in base al riferimento delle immagini, dopodiche per far sì che la cavità raggiunga la profondità corretta scalare la capsula lungo gli assi x e y con il comando "Scale" in modo tale da deformarla leggermente.
+### Successivamente ho clonato il cilindro e ho spostato entrambi sulla superificie del caricabatterie con l'aiuto degli snap
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/11.JPG)
 
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/8_872514.JPG)
+### Ora per creare la rientranza sulla faccia del caricabatterie creare una mesh come quella in figura con l'inserimento di loop e successivamente con lo spostamento dei vertici
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/12.JPG)
 
-### Attraverso gli snap utilizzati anche precendentemente nella sovrapposizione dei box, spostare la capsula sulla superficie creando una leggera intersezione tra le due superfici. 
-
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/9_872514.JPG)
-
-### Selezionando il box, dal menu "Create" selezionare "Compound" e poi "Boolean". Dal menù "Operand Parameters" cliccare sul comando Subtract e subito dopo dal menù laterale "Boolean Parameters"-->"Add Operands" e selezionare dal menù di sinistra il livello della capsula. Ciò permette la sottrazione booleana cioè si andrà a creare l'incavo dovuto all'intersezione dei due solidi.
-
-![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/10_872514.JPG)
-
+### Creare nuovi loop più o meno distanti a seconda delle rotondità che vogliamo ottenere con il comando TurboSmooth.
+![](https://github.com/MariangelaConsoli/labmod17_ex1/blob/master/img/tutorial/13.JPG)
 Con quest'ultimo passaggio la realizzazione del caricabatterie su 3DS max è terminata.
